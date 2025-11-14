@@ -1,0 +1,22 @@
+* {
+background-color:dimgray
+}
+h1{
+    color: cornflowerblue;
+}
+h1{
+    background-color: antiquewhite;
+}
+p,h4{
+    color: rgb(197, 150, 80);
+}
+p,h4{
+    background-color: darkcyan;
+}
+
+.XYZ{
+    color: darkred;
+}
+.XYZ{
+    background-color: darkseagreen;
+}
